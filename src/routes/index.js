@@ -28,6 +28,7 @@ const servicoRoutes = require('./servicoRoutes');
 const veiculoRoutes = require('./veiculoRoutes');
 const agendaRoutes = require('./agendaRoutes');
 const agendamentoRoutes = require('./agendamentoRoutes');
+const pagamentoRoutes = require('./pagamentoRoutes');
 
 const router = express.Router();
 
@@ -46,5 +47,6 @@ router.use('/servicos', servicoRoutes);
 router.use('/veiculos', veiculoRoutes);
 router.use('/agenda', agendaRoutes);
 router.use('/agendamentos', agendamentoRoutes);
+router.use('/pagamentos', pagamentoRoutes);
 
 module.exports = router;
