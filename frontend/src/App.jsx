@@ -14,9 +14,13 @@ import { Servicos } from './pages/Servicos';
 import { EmConstrucao } from './pages/EmConstrucao';
 import { MeusVeiculos } from './pages/MeusVeiculos';
 import { Agendar } from './pages/Agendar';
-import { MeusAgendamentos } from './pages/MeusAgendamentos';
 import { AdminAgenda } from './pages/AdminAgenda';
 import { AdminFuncionarios } from './pages/AdminFuncionarios';
+import { MeusAgendamentos } from './pages/MeusAgendamentos';
+import { AdminServicos } from './pages/AdminServicos';
+import { AdminAgendamentos } from './pages/AdminAgendamentos';
+import { Pagamento } from './pages/Pagamento';
+import { Tarefas } from './pages/Tarefas';
 import './App.css';
 
 /** Estrutura comum: navbar em cima, página embaixo */
@@ -51,17 +55,18 @@ export default function App() {
           <Route path="/agendar" element={<Agendar />} />
           <Route path="/meus-agendamentos" element={<MeusAgendamentos />} />
           <Route path="/meus-veiculos" element={<MeusVeiculos />} />
+          <Route path="/pagamento/:id" element={<Pagamento />} />
         </Route>
 
         {/* Funcionário */}
         <Route element={<RotaProtegida perfis={['FUNCIONARIO']} />}>
-          <Route path="/tarefas" element={<EmConstrucao titulo="Minhas tarefas" icone="checklist" />} />
+          <Route path="/tarefas" element={<Tarefas />} />
         </Route>
 
         {/* Administrador */}
         <Route element={<RotaProtegida perfis={['ADMIN']} />}>
-          <Route path="/admin/agendamentos" element={<EmConstrucao titulo="Agendamentos" icone="event_note" />} />
-          <Route path="/admin/servicos" element={<EmConstrucao titulo="Gerenciar serviços" icone="local_car_wash" />} />
+          <Route path="/admin/agendamentos" element={<AdminAgendamentos />} />
+          <Route path="/admin/servicos" element={<AdminServicos />} />
           <Route path="/admin/agenda" element={<AdminAgenda />} />
           <Route path="/admin/funcionarios" element={<AdminFuncionarios />} />
           <Route path="/admin/relatorios" element={<EmConstrucao titulo="Relatórios" icone="monitoring" />} />
