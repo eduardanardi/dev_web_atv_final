@@ -1,0 +1,60 @@
+.rel-filtros {
+  display: flex;
+  align-items: flex-end;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.rel-filtros input {
+  padding: 10px;
+  font: inherit;
+}
+
+.rel-atalhos {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.rel-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.rel-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1.25rem;
+}
+
+.rel-card__valor {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--cor-primaria);
+}
+
+.rel-bloco {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.25rem;
+}
+
+.rel-tabela {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.rel-tabela th,
+.rel-tabela td {
+  text-align: left;
+  padding: 0.5rem 0.25rem;
+  border-bottom: 1px solid #e5e9f0;
+}
+
+.rel-tabela th:not(:first-child),
+.rel-tabela td:not(:first-child) {
+  text-align: right;
+}
