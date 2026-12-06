@@ -1,0 +1,38 @@
+.tarefas-filtro {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.tarefas-filtro input {
+  padding: 10px;
+  font: inherit;
+}
+
+.tarefa {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.25rem;
+}
+
+.tarefa__topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.tarefa__hora {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--cor-primaria);
+}
+
+.tarefa__servicos {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}

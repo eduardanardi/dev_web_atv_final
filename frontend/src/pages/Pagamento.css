@@ -1,0 +1,67 @@
+.pag-bloco {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.25rem;
+}
+
+.pag-metodos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 0.75rem;
+}
+
+.pag-metodo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.9rem;
+  border: 2px solid #d9dfe8;
+  border-radius: var(--raio);
+  background: #fff;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.pag-metodo--marcado {
+  border-color: var(--cor-destaque);
+  background: #ebf4ff;
+}
+
+.pag-cartao__grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+.pag-cartao input {
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+}
+
+.pag-pix {
+  word-break: break-all;
+  padding: 0.9rem;
+  border-radius: var(--raio);
+  background: #f0f3f8;
+  font-family: monospace;
+  font-size: 0.85rem;
+}
+
+.pag-acoes {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.pag-sucesso {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 2rem 1rem;
+  text-align: center;
+  color: #1b6b36;
+}
